@@ -9,5 +9,5 @@ package gitprueba;
  * @author juana
  */
 public class clase1 {
-    
+    //Si lees esto eres muy listo
 }
